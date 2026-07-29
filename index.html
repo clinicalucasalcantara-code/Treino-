@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Meus Treinos</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Meus Treinos">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#F4F5F7">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACo0lEQVR4nO3dMU7jQBiAUUBob4DoOAm34hx7qz3VVhRuKPhAHsvOOH6vjhR75tPv2IqSx5fXtwf4ztOtD4B5iYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDtLzkW/27+P/zy94//vnmCOZ2Tyr9Pjy+nbA2/x6wl9dNpHZVumIy8qqcx54/X2YcJV2j2PsHK7Wx5yrtG8cW47+On1Mu0ruVkg7xrE96isMj5lXyeQgiYMkDtLWJ6RX+Fgwvx92YcuzsvE4ZHEKyzaNJTJ4WVHGuYzt10gcyjijgV3zgZS0Og5j47zW7p3JQRIHSRwkcZDEQTr0C8YD3BzdkMlBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdp9q8J3v3PTs78PUiTgyQOkjhI4iCJg7Q6jru/fbhja/fO5CCNxGF4nNHArg1ODn2cy9h+jT8hXd5v5gd8PNzqd0h/fW/dHGanQe4DKUkcJHGQdoxj+4XwCvdEM6+SyUHaN44tUV9hbCymXaXdJ8fY0V+njMWcq3TEZWXtOVytjMWEq3TQ35Uv5vmX9pnNs0qHxsG5uFshiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYP0CbwcbczgWDBvAAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACo0lEQVR4nO3dMU7jQBiAUUBob4DoOAm34hx7qz3VVhRuKPhAHsvOOH6vjhR75tPv2IqSx5fXtwf4ztOtD4B5iYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDtLzkW/27+P/zy94//vnmCOZ2Tyr9Pjy+nbA2/x6wl9dNpHZVumIy8qqcx54/X2YcJV2j2PsHK7Wx5yrtG8cW47+On1Mu0ruVkg7xrE96isMj5lXyeQgiYMkDtLWJ6RX+Fgwvx92YcuzsvE4ZHEKyzaNJTJ4WVHGuYzt10gcyjijgV3zgZS0Og5j47zW7p3JQRIHSRwkcZDEQTr0C8YD3BzdkMlBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdp9q8J3v3PTs78PUiTgyQOkjhI4iCJg7Q6jru/fbhja/fO5CCNxGF4nNHArg1ODn2cy9h+jT8hXd5v5gd8PNzqd0h/fW/dHGanQe4DKUkcJHGQdoxj+4XwCvdEM6+SyUHaN44tUV9hbCymXaXdJ8fY0V+njMWcq3TEZWXtOVytjMWEq3TQ35Uv5vmX9pnNs0qHxsG5uFshiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYP0CbwcbczgWDBvAAAAAElFTkSuQmCC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#15171E; --ink-soft:#3B3F4A; --muted:#8A8F9C;
+    --line:#E4E6EB; --paper:#F4F5F7; --card:#FFFFFF;
+    --A:#E5484D; --B:#3E63DD; --C:#D98A18; --D:#8E4EC6; --E:#12A594;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);
+    line-height:1.5;-webkit-font-smoothing:antialiased;
+    padding-bottom:calc(60px + env(safe-area-inset-bottom));
+    padding-top:env(safe-area-inset-top);
+  }
+  .wrap{max-width:660px;margin:0 auto;padding:0 14px}
+  input,button{font-family:inherit}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* HEADER */
+  header.top{padding:22px 4px 6px}
+  .top .kick{font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+  .top h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,8vw,42px);
+    line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin:6px 0 4px}
+  .top .help{font-size:12.5px;color:var(--muted);max-width:46ch}
+  #status{color:var(--accent);font-weight:600}
+
+  /* TAB BAR */
+  .tabs{position:sticky;top:0;z-index:20;background:var(--paper);
+    padding:12px 0 10px;margin:6px 0 4px;display:flex;gap:8px}
+  .tab{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;
+    padding:9px 4px 8px;text-align:center;cursor:pointer;transition:transform .08s,box-shadow .12s;
+    display:flex;flex-direction:column;align-items:center;gap:3px}
+  .tab:active{transform:scale(.96)}
+  .tab .l{font-family:'Archivo',sans-serif;font-weight:900;font-size:19px;line-height:1;color:var(--ink)}
+  .tab .s{font-family:'JetBrains Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;max-width:100%}
+  .tab[data-active="1"]{border-color:transparent;background:var(--tab-accent);
+    box-shadow:0 8px 20px -8px var(--tab-accent)}
+  .tab[data-active="1"] .l,.tab[data-active="1"] .s{color:#fff}
+
+  /* WORKOUT HEAD */
+  .wk-head{padding:12px 6px 4px}
+  .wk-head .tag{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .wk-head h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:23px;letter-spacing:-.01em;margin:3px 0 2px}
+  .wk-head .sub{font-size:13px;color:var(--muted)}
+
+  /* EXERCISE CARD */
+  .ex{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    margin:12px 0;overflow:hidden;box-shadow:0 1px 2px rgba(20,22,30,.04)}
+  .ex-head{position:relative;padding:15px 16px 13px 18px;border-bottom:1px solid var(--line)}
+  .ex-head::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--accent)}
+  .ex-idx{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--accent);
+    letter-spacing:.05em}
+  .name-in{width:100%;border:none;background:transparent;font-family:'Archivo',sans-serif;
+    font-weight:700;font-size:16.5px;letter-spacing:-.01em;color:var(--ink);padding:3px 0 2px;
+    border-bottom:1.5px solid transparent}
+  .name-in:focus{outline:none;border-bottom-color:var(--accent)}
+  .meta-row{display:flex;align-items:center;gap:8px;margin-top:5px;flex-wrap:wrap}
+  .alvo{display:inline-flex;align-items:center;gap:5px;font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;font-weight:700;color:var(--ink-soft);background:var(--paper);
+    border:1px solid var(--line);border-radius:7px;padding:3px 7px}
+  .alvo input{border:none;background:transparent;width:52px;font:inherit;color:var(--ink);padding:0}
+  .alvo input:focus{outline:none}
+  .note{font-size:11.5px;color:var(--muted);font-style:italic}
+  .kill{margin-left:auto;border:none;background:transparent;color:var(--muted);font-size:17px;
+    cursor:pointer;padding:2px 4px;line-height:1;border-radius:6px}
+  .kill:active{background:var(--paper)}
+
+  /* SETS */
+  .sets{padding:12px 16px 4px}
+  .sets-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
+  .sets-top .lbl{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;
+    letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  .stepper{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  .stepper button{width:32px;height:30px;border:none;background:var(--card);color:var(--accent);
+    font-size:18px;font-weight:700;cursor:pointer;display:grid;place-items:center}
+  .stepper button:active{background:var(--paper)}
+  .stepper .val{min-width:34px;text-align:center;font-family:'JetBrains Mono',monospace;
+    font-weight:700;font-size:14px;border-left:1px solid var(--line);border-right:1px solid var(--line);
+    line-height:30px}
+
+  .set-row{display:grid;grid-template-columns:58px 1fr 1fr;gap:8px;align-items:center;
+    padding:5px 0}
+  .set-row .sn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--muted);
+    letter-spacing:.04em}
+  .field{position:relative}
+  .field input{width:100%;border:1px solid var(--line);border-radius:9px;background:var(--paper);
+    padding:9px 34px 9px 11px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14px;
+    color:var(--ink);text-align:left}
+  .field input:focus{outline:none;border-color:var(--accent);background:#fff}
+  .field .u{position:absolute;right:11px;top:50%;transform:translateY(-50%);
+    font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;color:var(--muted);
+    text-transform:uppercase;letter-spacing:.05em;pointer-events:none}
+  .col-h{display:grid;grid-template-columns:58px 1fr 1fr;gap:8px;padding:0 0 2px}
+  .col-h span{font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--muted)}
+  .col-h span:first-child{grid-column:1}
+
+  /* PROGRESS */
+  .prog{padding:12px 16px 16px;background:linear-gradient(180deg,transparent,var(--paper) 30%)}
+  .prog-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .cur{display:flex;align-items:baseline;gap:8px}
+  .cur .big{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:20px;color:var(--accent);line-height:1}
+  .cur .cap{font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--muted)}
+  .delta{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px}
+  .delta.up{color:#0E8A5F;background:#E7F6EF} .delta.down{color:#C13650;background:#FCEDEF}
+  .delta.flat{color:var(--muted);background:var(--paper)}
+  .reg{border:none;background:var(--accent);color:#fff;font-family:'JetBrains Mono',monospace;
+    font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+    padding:10px 14px;border-radius:10px;cursor:pointer;white-space:nowrap;
+    box-shadow:0 6px 16px -8px var(--accent)}
+  .reg:active{transform:translateY(1px)}
+  .spark{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:10px 12px 8px;margin-top:2px}
+  .spark-empty{font-size:11.5px;color:var(--muted);text-align:center;padding:12px 0;
+    font-family:'JetBrains Mono',monospace;letter-spacing:.02em}
+  .hist{list-style:none;margin-top:9px;display:flex;flex-direction:column;gap:4px}
+  .hist li{display:flex;align-items:center;gap:8px;font-size:12px;padding:6px 10px;
+    background:var(--card);border:1px solid var(--line);border-radius:8px}
+  .hist .hd{font-family:'JetBrains Mono',monospace;color:var(--muted);font-size:11px}
+  .hist .hv{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--ink)}
+  .hist .hx{margin-left:auto;border:none;background:transparent;color:var(--muted);cursor:pointer;
+    font-size:13px;padding:0 3px}
+  .toggle-h{background:none;border:none;color:var(--accent);font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;
+    margin-top:9px;padding:4px 0}
+
+  /* cardio */
+  .cardio-fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:12px 16px 4px}
+  .cardio-fields .field input{padding-right:40px}
+
+  /* add / footer */
+  .add-ex{width:100%;border:1.5px dashed var(--line);background:var(--card);color:var(--ink-soft);
+    border-radius:12px;padding:13px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;
+    letter-spacing:.05em;text-transform:uppercase;cursor:pointer;margin:6px 0 4px}
+  .add-ex:active{background:var(--paper)}
+  footer{margin-top:24px;padding:16px 6px 8px;border-top:1px solid var(--line);text-align:center}
+  footer p{font-size:11.5px;color:var(--muted);line-height:1.6;margin-bottom:10px}
+  .reset{border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:9px;
+    padding:9px 16px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+  .reset:active{background:var(--paper)}
+
+  .failbar{display:none;background:#FCEDEF;border:1px solid #F2C9CE;color:#8C2233;
+    border-radius:12px;padding:12px 14px;margin:10px 0 2px;font-size:12.5px;line-height:1.55}
+  .retry{display:block;margin-top:10px;border:1px solid #E3A3AC;background:#fff;color:#8C2233;
+    border-radius:9px;padding:9px 14px;font-family:'JetBrains Mono',monospace;font-size:10.5px;
+    font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+  .backup{display:flex;gap:8px;justify-content:center;margin-bottom:10px}
+  .bk{flex:1;max-width:190px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+    border-radius:10px;padding:11px 8px;font-family:'JetBrains Mono',monospace;font-size:10.5px;
+    font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+  .bk:active{background:var(--paper)}
+  .bk-note{font-size:11px;color:var(--muted);line-height:1.55;margin-bottom:12px}
+
+  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);
+    background:var(--ink);color:#fff;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;padding:10px 18px;border-radius:999px;opacity:0;
+    transition:opacity .2s,transform .2s;pointer-events:none;z-index:50}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="kick">Ficha · Intermediário</div>
+    <h1>Meus Treinos</h1>
+    <p class="help">Toque para editar séries, reps e carga. Toque em <b>Registrar</b> pra salvar a evolução. <span id="status">Salvo automaticamente.</span></p>
+  </header>
+  <div class="failbar" id="failbar">
+    <b>Atenção: não estou conseguindo salvar agora.</b>
+    Pra não arriscar apagar seu histórico, não vou gravar nada por cima. Suas alterações estão só na tela — exporte o backup antes de fechar.
+    <button class="retry" id="retry">Tentar conectar de novo</button>
+  </div>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="main"></main>
+  <footer>
+    <p>Salvo automaticamente. O gráfico de cada exercício mostra a progressão da carga a cada sessão registrada.</p>
+    <div class="backup">
+      <button class="bk" id="export">↓ Exportar backup</button>
+      <button class="bk" id="import">↑ Importar backup</button>
+    </div>
+    <p class="bk-note">O backup é um arquivo com todos os seus treinos e histórico. Guarde no celular ou mande pra você mesmo no WhatsApp — com ele, dá pra restaurar tudo em qualquer aparelho.</p>
+    <button class="reset" id="reset">Restaurar treinos originais</button>
+  </footer>
+</div>
+<div class="toast" id="toast">Salvo ✓</div>
+
+<script>
+"use strict";
+
+/* ---------- SEED ---------- */
+const A=(n,reps,w)=>Array.from({length:n},()=>({reps:String(reps),weight:w==null?"":String(w)}));
+const SEED={
+  order:["A","B","C","D","E"],
+  workouts:{
+    A:{name:"Treino A",focus:"Peitoral · Ombros · Tríceps",exercises:[
+      {id:"a1",type:"s",name:"Supino Reto com Barra",alvo:"8–12",note:"Aquecimento 2×15 crescente",sets:A(3,8,10),history:[]},
+      {id:"a2",type:"s",name:"Supino Inclinado com Halteres",alvo:"8–12",note:"",sets:A(3,8,14),history:[]},
+      {id:"a3",type:"s",name:"Voador na Máquina",alvo:"10–15",note:"",sets:A(3,11,40),history:[]},
+      {id:"a4",type:"s",name:"Elevação Lateral com Halteres",alvo:"8–12",note:"",sets:A(3,11,5),history:[]},
+      {id:"a5",type:"s",name:"Desenvolvimento de Ombros na Máquina",alvo:"10–15",note:"Pegada pronada",sets:A(3,12,5),history:[]},
+      {id:"a6",type:"s",name:"Extensão de Tríceps na Polia (corda)",alvo:"10–15",note:"",sets:A(3,10,15),history:[]},
+      {id:"a7",type:"c",name:"Caminhada na esteira",note:"30 min · 6 km/h",cardio:{tempo:"30",vel:"6",dist:""},history:[]}
+    ]},
+    B:{name:"Treino B",focus:"Costas · Bíceps",exercises:[
+      {id:"b1",type:"s",name:"Remada Curvada com Barra",alvo:"8–12",note:"Aquecimento 2×15 crescente",sets:A(3,10,10),history:[]},
+      {id:"b2",type:"s",name:"Remada Sentado na Máquina",alvo:"10–15",note:"Pegada neutra",sets:A(3,12,30),history:[]},
+      {id:"b3",type:"s",name:"Remada Unilateral com Halter",alvo:"8–12",note:"",sets:A(3,10,16),history:[]},
+      {id:"b4",type:"s",name:"Remada Sentada na Polia",alvo:"8–12",note:"Barra reta",sets:A(3,9,30),history:[]},
+      {id:"b5",type:"s",name:"Pulldown na Polia Alta",alvo:"10–15",note:"",sets:A(3,13,30),history:[]},
+      {id:"b6",type:"s",name:"Rosca Bíceps Direta com Barra",alvo:"8–12",note:"",sets:A(3,8,5),history:[]}
+    ]},
+    C:{name:"Treino C",focus:"Membros Inferiores Completo",exercises:[
+      {id:"c1",type:"s",name:"Agachamento com Barra",alvo:"8–12",note:"Aquecimento 2×15 crescente",sets:A(4,9,5),history:[]},
+      {id:"c2",type:"s",name:"Leg Press 45",alvo:"10–15",note:"",sets:A(3,12,40),history:[]},
+      {id:"c3",type:"s",name:"Extensão de Pernas (Cadeira Extensora)",alvo:"8–12",note:"",sets:A(3,12,20),history:[]},
+      {id:"c4",type:"s",name:"Stiff com Halteres",alvo:"8–12",note:"",sets:A(3,10,null),history:[]},
+      {id:"c5",type:"s",name:"Flexão de Pernas (Cadeira Flexora)",alvo:"10–15",note:"",sets:A(3,15,30),history:[]},
+      {id:"c6",type:"s",name:"Flexão de Pernas (Mesa Flexora)",alvo:"8–12",note:"",sets:A(3,12,35),history:[]},
+      {id:"c7",type:"s",name:"Gêmeos Sentado na Máquina",alvo:"10–15",note:"",sets:A(3,12,40),history:[]}
+    ]},
+    D:{name:"Treino D",focus:"Ombros · Peitoral · Tríceps",exercises:[
+      {id:"d1",type:"s",name:"Desenvolvimento de Ombros com Halteres",alvo:"8–12",note:"Aquecimento 2×15 · 8kg",sets:A(3,12,10),history:[]},
+      {id:"d2",type:"s",name:"Voador na Máquina",alvo:"8–12",note:"",sets:A(3,12,45),history:[]},
+      {id:"d3",type:"s",name:"Supino Reto com Halteres",alvo:"8–12",note:"",sets:A(3,12,10),history:[]},
+      {id:"d4",type:"s",name:"Elevação Lateral com Halteres",alvo:"8–12",note:"",sets:A(3,9,6),history:[]},
+      {id:"d5",type:"s",name:"Voador Invertido na Máquina",alvo:"8–12",note:"Pegada pronada",sets:A(3,9,45),history:[]},
+      {id:"d6",type:"s",name:"Crucifixo Invertido na Máquina",alvo:"Drop-set",note:"Drop-set 50%",sets:A(3,10,10),history:[]},
+      {id:"d7",type:"s",name:"Tríceps Testa com Barra H",alvo:"8–12",note:"",sets:A(3,8,5),history:[]},
+      {id:"d8",type:"c",name:"Caminhada na esteira",note:"30 min · 6 km/h",cardio:{tempo:"30",vel:"6",dist:""},history:[]}
+    ]},
+    E:{name:"Treino E",focus:"Costas · Bíceps",exercises:[
+      {id:"e1",type:"s",name:"Puxador Frontal",alvo:"8–12",note:"Pirâmide: 15@15kg · 15@25kg",sets:A(3,9,35),history:[]},
+      {id:"e2",type:"s",name:"Puxador Hammer (pegada supinada)",alvo:"10–15",note:"",sets:A(3,9,30),history:[]},
+      {id:"e3",type:"s",name:"Puxador Frontal (pegada supinada)",alvo:"8–12",note:"",sets:A(3,9,35),history:[]},
+      {id:"e4",type:"s",name:"Pulldown na Polia Alta",alvo:"10–15",note:"",sets:A(3,13,30),history:[]},
+      {id:"e5",type:"s",name:"Rosca Bíceps Direta na Polia",alvo:"8–12",note:"",sets:A(3,12,30),history:[]},
+      {id:"e6",type:"s",name:"Rosca Bíceps Martelo Alternada",alvo:"8–12",note:"",sets:A(3,9,6),history:[]},
+      {id:"e7",type:"c",name:"Caminhada na esteira",note:"30 min · 6 km/h",cardio:{tempo:"30",vel:"6",dist:""},history:[]}
+    ]}
+  }
+};
+
+/* ---------- STORAGE ---------- */
+const KEY="treinos_lucas_v1";
+let backend="—";
+let mode=null;      // "cloud" | "local"
+let loaded=false;   // TRUE only once we KNOW what is stored. Never write before this.
+
+// A storage call that never resolves must never freeze the app.
+function withTimeout(promise,ms){
+  return Promise.race([
+    Promise.resolve(promise),
+    new Promise((_,rej)=>setTimeout(()=>rej(new Error("timeout")),ms))
+  ]);
+}
+
+// Health check. Tells apart "no data yet" from "could not read".
+// This distinction is what stops the history from being overwritten by the base sheet.
+async function probe(){
+  if(window.storage&&window.storage.list){
+    try{
+      const r=await withTimeout(window.storage.list("treinos",false),2500);
+      if(r&&Array.isArray(r.keys)) return {mode:"cloud",keys:r.keys};
+    }catch(e){}
+    return {mode:"fail"};
+  }
+  try{
+    const t="__probe"+Date.now();
+    localStorage.setItem(t,"1");
+    const back=localStorage.getItem(t)==="1";
+    localStorage.removeItem(t);
+    if(back) return {mode:"local",keys:localStorage.getItem(KEY)?[KEY]:[]};
+  }catch(e){}
+  return {mode:"fail"};
+}
+
+const Store={
+  async read(){
+    if(mode==="cloud"){
+      const r=await withTimeout(window.storage.get(KEY,false),2500);
+      return r&&r.value?JSON.parse(r.value):null;
+    }
+    const v=localStorage.getItem(KEY);
+    return v?JSON.parse(v):null;
+  },
+  async write(obj){
+    const s=JSON.stringify(obj);
+    if(mode==="cloud"){
+      const r=await withTimeout(window.storage.set(KEY,s,false),2500);
+      if(!r) throw new Error("gravação recusada");
+      return "nuvem";
+    }
+    localStorage.setItem(KEY,s);
+    if(localStorage.getItem(KEY)!==s) throw new Error("não confirmou");
+    return "aparelho";
+  }
+};
+
+/* ---------- HELPERS ---------- */
+function h(tag,attrs,...kids){
+  const e=document.createElement(tag); attrs=attrs||{};
+  for(const k in attrs){
+    const v=attrs[k]; if(v==null||v===false) continue;
+    if(k==="class")e.className=v;
+    else if(k==="html")e.innerHTML=v;
+    else if(k.slice(0,2)==="on")e.addEventListener(k.slice(2).toLowerCase(),v);
+    else e.setAttribute(k,v);
+  }
+  for(const kid of kids.flat()){ if(kid==null||kid===false)continue; e.append(kid.nodeType?kid:document.createTextNode(kid)); }
+  return e;
+}
+const ACCENT={A:"var(--A)",B:"var(--B)",C:"var(--C)",D:"var(--D)",E:"var(--E)"};
+function todayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function fmtDate(k){const p=k.split("-");return p[2]+"/"+p[1];}
+function topWeight(ex){const ws=ex.sets.map(s=>parseFloat(s.weight)).filter(v=>!isNaN(v));return ws.length?Math.max(...ws):null;}
+function topSet(ex){let best=null;ex.sets.forEach(s=>{const w=parseFloat(s.weight);if(!isNaN(w)&&(best==null||w>parseFloat(best.weight)))best=s;});return best;}
+
+let toastT;
+function setStatus(txt,bad){
+  const st=document.getElementById("status");
+  if(!st)return;
+  st.textContent=txt;
+  st.style.color=bad?"#C13650":"";
+}
+function showFailBanner(){
+  const b=document.getElementById("failbar");
+  if(b)b.style.display="block";
+}
+function hideFailBanner(){
+  const b=document.getElementById("failbar");
+  if(b)b.style.display="none";
+}
+
+let saveT, saving=false, dirty=false;
+
+// Performs a save and reports the TRUE result.
+async function doSave(){
+  // SAFETY: never write before we have successfully read what is stored.
+  // A failed read must never let the base sheet overwrite real history.
+  if(!loaded){
+    setStatus("NÃO SALVOU — dados não carregados",true);
+    showFailBanner();
+    return null;
+  }
+  saving=true;
+  let ok=null;
+  try{ ok=await Store.write(state); }catch(e){ ok=null; }
+  saving=false; dirty=false;
+  if(ok){
+    backend=ok; hideFailBanner();
+    setStatus("Salvo ✓ ("+ok+")",false);
+    const t=document.getElementById("toast");
+    t.textContent="Salvo ✓"; t.classList.add("show");
+    clearTimeout(toastT);
+    toastT=setTimeout(()=>{t.classList.remove("show");setStatus("Salvo automaticamente ("+backend+").",false);},1100);
+  }else{
+    setStatus("NÃO SALVOU — exporte seu backup",true);
+    showFailBanner();
+  }
+  return ok;
+}
+function queueSave(){dirty=true;clearTimeout(saveT);saveT=setTimeout(doSave,350);}
+
+// Flush pending saves before the page is hidden or closed.
+function flushSave(){ if(dirty&&!saving){clearTimeout(saveT);doSave();} }
+window.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushSave();});
+window.addEventListener("pagehide",flushSave);
+window.addEventListener("blur",flushSave);
+
+/* ---------- STATE ---------- */
+let state=null, active="A";
+
+/* ---------- SPARKLINE ---------- */
+function sparkline(vals,color){
+  if(vals.length<2) return h("div",{class:"spark-empty"},"Registre 2+ sessões para ver o gráfico");
+  const w=300,ht=48,pad=5,min=Math.min(...vals),max=Math.max(...vals),rng=(max-min)||1;
+  const sx=(w-pad*2)/(vals.length-1);
+  const pts=vals.map((v,i)=>[pad+i*sx, pad+(ht-pad*2)*(1-(v-min)/rng)]);
+  const line=pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" ");
+  const area=line+" L"+pts[pts.length-1][0].toFixed(1)+" "+ht+" L"+pts[0][0].toFixed(1)+" "+ht+" Z";
+  const svg=`<svg viewBox="0 0 ${w} ${ht}" preserveAspectRatio="none" style="width:100%;height:46px;display:block">
+    <path d="${area}" fill="${color}" fill-opacity="0.10" stroke="none"/>
+    <path d="${line}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`;
+  return h("div",{class:"spark",html:svg});
+}
+
+/* ---------- CARDS ---------- */
+function buildStrength(wk,ex,i){
+  const accent=ACCENT[wk];
+  const card=h("section",{class:"ex",style:"--accent:"+accent});
+  card.dataset.id=ex.id;
+
+  // head
+  const nameIn=h("input",{class:"name-in",value:ex.name,"aria-label":"Nome do exercício",
+    oninput:e=>{ex.name=e.target.value;queueSave();}});
+  const alvoIn=h("input",{value:ex.alvo||"","aria-label":"Faixa de repetições",
+    oninput:e=>{ex.alvo=e.target.value;queueSave();}});
+  const kill=h("button",{class:"kill","aria-label":"Remover exercício",title:"Remover",
+    onclick:()=>{if(confirm("Remover \""+ex.name+"\"?")){const arr=state.workouts[wk].exercises;arr.splice(arr.indexOf(ex),1);queueSave();renderWorkout();}}},"×");
+  const meta=h("div",{class:"meta-row"},
+    h("span",{class:"alvo"},"alvo ",alvoIn),
+    ex.note?h("span",{class:"note"},ex.note):null,
+    kill);
+  card.append(h("div",{class:"ex-head"},h("div",{class:"ex-idx"},String(i+1).padStart(2,"0")),nameIn,meta));
+
+  // sets
+  const setsWrap=h("div",{class:"sets"});
+  const stepVal=h("span",{class:"val"},String(ex.sets.length));
+  const stepper=h("div",{class:"stepper"},
+    h("button",{"aria-label":"Menos uma série",onclick:()=>{if(ex.sets.length>1){ex.sets.pop();queueSave();rerenderCard(wk,ex,i);}}},"−"),
+    stepVal,
+    h("button",{"aria-label":"Mais uma série",onclick:()=>{const last=ex.sets[ex.sets.length-1]||{reps:"",weight:""};ex.sets.push({reps:last.reps,weight:last.weight});queueSave();rerenderCard(wk,ex,i);}},"+"));
+  setsWrap.append(h("div",{class:"sets-top"},h("span",{class:"lbl"},"Séries"),stepper));
+  setsWrap.append(h("div",{class:"col-h"},h("span",{},"Série"),h("span",{},"Reps"),h("span",{},"Carga")));
+  ex.sets.forEach((s,idx)=>{
+    const reps=h("input",{value:s.reps,inputmode:"numeric","aria-label":"Reps série "+(idx+1),
+      oninput:e=>{s.reps=e.target.value;queueSave();}});
+    const wt=h("input",{value:s.weight,inputmode:"decimal","aria-label":"Carga série "+(idx+1),
+      oninput:e=>{s.weight=e.target.value;queueSave();refreshProg(card,ex,accent);}});
+    setsWrap.append(h("div",{class:"set-row"},
+      h("span",{class:"sn"},"#"+(idx+1)),
+      h("div",{class:"field"},reps),
+      h("div",{class:"field"},wt,h("span",{class:"u"},"kg"))));
+  });
+  card.append(setsWrap);
+
+  // progress
+  card.append(buildProg(ex,accent));
+  return card;
+}
+
+function buildProg(ex,accent){
+  const prog=h("div",{class:"prog"});
+  prog.append(progTop(ex,accent));
+  const vals=ex.history.map(e=>e.weight);
+  prog.append(sparkline(vals,accent));
+  if(ex.history.length){
+    let open=false;
+    const list=h("ul",{class:"hist",style:"display:none"});
+    const fill=()=>{list.innerHTML="";ex.history.slice().reverse().forEach(en=>{
+      list.append(h("li",{},
+        h("span",{class:"hd"},fmtDate(en.date)),
+        h("span",{class:"hv"},en.weight+" kg × "+en.reps),
+        h("button",{class:"hx","aria-label":"Apagar registro",onclick:()=>{
+          const ix=ex.history.findIndex(x=>x.date===en.date);if(ix>-1)ex.history.splice(ix,1);
+          queueSave();refreshProg(prog.parentNode,ex,accent);}},"×")));
+    });};
+    const tog=h("button",{class:"toggle-h",onclick:()=>{open=!open;list.style.display=open?"flex":"none";tog.textContent=open?"Ocultar histórico":"Ver histórico ("+ex.history.length+")";}},"Ver histórico ("+ex.history.length+")");
+    fill();
+    prog.append(tog,list);
+  }
+  return prog;
+}
+
+function progTop(ex,accent){
+  const tw=topWeight(ex);
+  const hist=ex.history;
+  let delta=null;
+  if(hist.length>=2){const d=hist[hist.length-1].weight-hist[hist.length-2].weight;delta=d;}
+  const dEl=delta==null?null:h("span",{class:"delta "+(delta>0?"up":delta<0?"down":"flat")},(delta>0?"▲ +":delta<0?"▼ ":"= ")+(delta===0?"igual":Math.abs(delta)+" kg"));
+  const reg=h("button",{class:"reg",onclick:()=>registrar(ex,accent)},"Registrar");
+  return h("div",{class:"prog-top"},
+    h("div",{class:"cur"},
+      h("span",{class:"big"},tw==null?"—":tw+" kg"),
+      h("span",{class:"cap"},"carga atual"),
+      dEl),
+    reg);
+}
+
+function registrar(ex,accent){
+  const ts=topSet(ex);
+  if(!ts){flashMsg("Adicione uma carga antes de registrar");return;}
+  const entry={date:todayKey(),weight:parseFloat(ts.weight),reps:ts.reps,sets:ex.sets.length};
+  const ix=ex.history.findIndex(e=>e.date===entry.date);
+  if(ix>-1)ex.history[ix]=entry; else ex.history.push(entry);
+  ex.history.sort((a,b)=>a.date<b.date?-1:1);
+  queueSave();
+  // re-render this card's progress
+  const card=document.querySelector('.ex[data-id="'+ex.id+'"]');
+  if(card)refreshProg(card,ex,accent);
+}
+
+function refreshProg(card,ex,accent){
+  const old=card.querySelector(".prog");
+  if(old){const n=buildProg(ex,accent);old.replaceWith(n);}
+}
+
+function buildCardio(wk,ex,i){
+  const accent=ACCENT[wk];
+  const card=h("section",{class:"ex",style:"--accent:"+accent});
+  card.dataset.id=ex.id;
+  const nameIn=h("input",{class:"name-in",value:ex.name,oninput:e=>{ex.name=e.target.value;queueSave();}});
+  const kill=h("button",{class:"kill",title:"Remover",onclick:()=>{if(confirm("Remover \""+ex.name+"\"?")){const arr=state.workouts[wk].exercises;arr.splice(arr.indexOf(ex),1);queueSave();renderWorkout();}}},"×");
+  card.append(h("div",{class:"ex-head"},h("div",{class:"ex-idx"},String(i+1).padStart(2,"0")),nameIn,
+    h("div",{class:"meta-row"},h("span",{class:"alvo"},"cardio"),kill)));
+  const c=ex.cardio;
+  const mk=(key,label,unit,mode)=>h("div",{class:"field"},
+    h("input",{value:c[key],inputmode:mode,"aria-label":label,oninput:e=>{c[key]=e.target.value;queueSave();}}),
+    h("span",{class:"u"},unit));
+  card.append(h("div",{class:"cardio-fields"},mk("tempo","Tempo","min","numeric"),mk("vel","Velocidade","km/h","decimal"),mk("dist","Distância","km","decimal")));
+
+  // simple register + history for cardio (distance)
+  const prog=h("div",{class:"prog"});
+  const reg=h("button",{class:"reg",onclick:()=>{
+    const entry={date:todayKey(),tempo:c.tempo,vel:c.vel,dist:c.dist};
+    const ix=ex.history.findIndex(e=>e.date===entry.date);
+    if(ix>-1)ex.history[ix]=entry;else ex.history.push(entry);
+    ex.history.sort((a,b)=>a.date<b.date?-1:1);queueSave();renderWorkout();
+  }},"Registrar");
+  prog.append(h("div",{class:"prog-top"},h("div",{class:"cur"},
+    h("span",{class:"big"},c.dist?c.dist+" km":(c.tempo||"—")+" min"),
+    h("span",{class:"cap"},"última sessão")),reg));
+  if(ex.history.length){
+    const list=h("ul",{class:"hist"});
+    ex.history.slice().reverse().forEach(en=>list.append(h("li",{},
+      h("span",{class:"hd"},fmtDate(en.date)),
+      h("span",{class:"hv"},(en.dist?en.dist+" km · ":"")+en.tempo+" min · "+en.vel+" km/h"),
+      h("button",{class:"hx",onclick:()=>{const ix=ex.history.findIndex(x=>x.date===en.date);if(ix>-1)ex.history.splice(ix,1);queueSave();renderWorkout();}},"×"))));
+    prog.append(list);
+  }
+  card.append(prog);
+  return card;
+}
+
+function rerenderCard(wk,ex,i){
+  const card=document.querySelector('.ex[data-id="'+ex.id+'"]');
+  if(!card)return;
+  const fresh=ex.type==="c"?buildCardio(wk,ex,i):buildStrength(wk,ex,i);
+  card.replaceWith(fresh);
+}
+
+/* ---------- RENDER ---------- */
+function flashMsg(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove("show");t.textContent="Salvo ✓";},1400);}
+
+function renderTabs(){
+  const nav=document.getElementById("tabs");nav.innerHTML="";
+  state.order.forEach(k=>{
+    const wk=state.workouts[k];
+    const t=h("div",{class:"tab",role:"button",tabindex:"0","data-active":k===active?"1":"0",
+      style:"--tab-accent:"+ACCENT[k],
+      onclick:()=>{active=k;renderTabs();renderWorkout();window.scrollTo({top:0,behavior:"smooth"});},
+      onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();active=k;renderTabs();renderWorkout();}}},
+      h("span",{class:"l"},k),
+      h("span",{class:"s"},wk.focus.split(" ")[0]));
+    nav.append(t);
+  });
+}
+
+function renderWorkout(){
+  const main=document.getElementById("main");main.innerHTML="";
+  const wk=state.workouts[active];
+  main.style.setProperty("--accent",ACCENT[active]);
+  const strengthCount=wk.exercises.filter(e=>e.type!=="c").length;
+  main.append(h("div",{class:"wk-head",style:"--accent:"+ACCENT[active]},
+    h("div",{class:"tag"},"Treino "+active),
+    h("h2",{},wk.focus),
+    h("div",{class:"sub"},wk.exercises.length+" exercícios · "+strengthCount+" com carga")));
+  wk.exercises.forEach((ex,i)=>main.append(ex.type==="c"?buildCardio(active,ex,i):buildStrength(active,ex,i)));
+  main.append(h("button",{class:"add-ex",onclick:()=>{
+    wk.exercises.push({id:"x"+Date.now(),type:"s",name:"Novo exercício",alvo:"8–12",note:"",sets:A(3,10,null),history:[]});
+    queueSave();renderWorkout();
+  }},"＋ Adicionar exercício"));
+}
+
+/* ---------- BACKUP ---------- */
+function exportBackup(){
+  const data=JSON.stringify(state,null,2);
+  const stamp=todayKey();
+  try{
+    const blob=new Blob([data],{type:"application/json"});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement("a");
+    a.href=url; a.download="treinos-backup-"+stamp+".json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    flashMsg("Backup exportado");
+  }catch(e){
+    // Fallback: show the raw text so it can be copied manually.
+    window.prompt("Copie e guarde este texto (é o seu backup):",data);
+  }
+}
+function importBackup(){
+  const txt=window.prompt("Cole aqui o conteúdo do arquivo de backup:");
+  if(!txt)return;
+  try{
+    const obj=JSON.parse(txt);
+    if(!obj||!obj.workouts||!obj.order) throw new Error("formato");
+    state=obj; active=state.order[0]||"A";
+    renderTabs(); renderWorkout(); doSave();
+    flashMsg("Backup restaurado");
+  }catch(e){
+    alert("Não consegui ler esse backup. Verifique se colou o conteúdo completo do arquivo.");
+  }
+}
+
+/* ---------- INIT ---------- */
+
+// Boots the data layer. Returns true if it is safe to save.
+async function connect(){
+  const p=await probe();
+  if(p.mode==="fail"){
+    loaded=false;
+    setStatus("NÃO SALVOU — não consegui acessar seus dados",true);
+    showFailBanner();
+    return false;
+  }
+  mode=p.mode;
+  const hadData=p.keys.indexOf(KEY)>-1;
+  if(hadData){
+    // Data exists. We MUST read it successfully before we are allowed to write.
+    let data=null;
+    try{ data=await Store.read(); }
+    catch(e){
+      loaded=false;
+      setStatus("NÃO SALVOU — seus dados existem mas não abriram",true);
+      showFailBanner();
+      return false;   // history stays untouched on disk
+    }
+    if(data&&data.workouts){
+      state=data;
+      if(!state.order||!state.order.length)state.order=SEED.order;
+      if(state.order.indexOf(active)<0)active=state.order[0];
+      renderTabs();renderWorkout();
+    }
+  }
+  loaded=true;
+  hideFailBanner();
+  backend=mode==="cloud"?"nuvem":"aparelho";
+  setStatus("Salvo automaticamente ("+backend+").",false);
+  // First run on this device: write the starting state so there is a record to reload.
+  if(!hadData){ try{ await Store.write(state); }catch(e){} }
+  return true;
+}
+
+async function init(){
+  // 1. ALWAYS render first. The screen must never wait on storage.
+  state=JSON.parse(JSON.stringify(SEED));
+  renderTabs();renderWorkout();
+
+  document.getElementById("export").addEventListener("click",exportBackup);
+  document.getElementById("import").addEventListener("click",importBackup);
+  document.getElementById("retry").addEventListener("click",async()=>{
+    setStatus("Tentando...",false);
+    const ok=await connect();
+    if(ok)flashMsg("Conectado ✓");
+  });
+  document.getElementById("reset").addEventListener("click",()=>{
+    if(confirm("Isso apaga suas edições e o histórico, voltando aos treinos originais. Continuar?")){
+      state=JSON.parse(JSON.stringify(SEED));active="A";renderTabs();renderWorkout();doSave();
+    }
+  });
+
+  // 2. Then connect to storage — read before ever writing.
+  await connect();
+}
+
+// If anything at all goes wrong, say so on screen instead of showing a dead page.
+init().catch(err=>{
+  setStatus("Erro ao iniciar",true);
+  showFailBanner();
+  console.error(err);
+});
+</script>
+</body>
+</html>
